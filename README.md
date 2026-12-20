@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://osamaayaz.vercel.app"><img src="https://img.shields.io/badge/Portfolio-osamaayaz.vercel.app-111827?logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.osamaayaz.dev"><img src="https://img.shields.io/badge/Portfolio-www.osamaayaz.dev-111827?logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://linkedin.com/in/osama-ayaz-2005abc"><img src="https://img.shields.io/badge/LinkedIn-Osama_Ayaz-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:usamaayaz475@gmail.com"><img src="https://img.shields.io/badge/Email-usamaayaz475@gmail.com-EA4335?logo=gmail&logoColor=white" alt="Email"></a>
 </p>
