@@ -137,9 +137,9 @@ I'm a Software Engineering student in Islamabad, Pakistan, building across three
 
 ### ♟️ Community chess
 
-**Game 1 · White ⚪ to move.** Anyone can play: pick a move, press **Create** on the page that opens, and the board updates in about a minute. One move per turn, so you can't play twice in a row.
+**Game 1 · Black ⚫ to move.** Anyone can play: pick a move, press **Create** on the page that opens, and the board updates in about a minute. One move per turn, so you can't play twice in a row.
 
-<p align="center"><img src="chess/board-1-0.svg" width="420" alt="Chess board, White to move"></p>
+<p align="center"><img src="chess/board-1-1.svg" width="420" alt="Chess board, Black to move"></p>
 
 <details open>
 <summary><b>👉 Make your move</b></summary>
@@ -147,17 +147,29 @@ I'm a Software Engineering student in Islamabad, Pakistan, building across three
 
 | Piece | Move to |
 | :-- | :-- |
-| Knight b1 | [a3](https://github.com/usama-codes/usama-codes/issues/new?title=chess%7C1%7C0%7Cb1a3&body=Just%20press%20Create.%20Don%27t%20change%20the%20title.%20The%20board%20updates%20in%20about%20a%20minute.) · [c3](https://github.com/usama-codes/usama-codes/issues/new?title=chess%7C1%7C0%7Cb1c3&body=Just%20press%20Create.%20Don%27t%20change%20the%20title.%20The%20board%20updates%20in%20about%20a%20minute.) |
-| Knight g1 | [f3](https://github.com/usama-codes/usama-codes/issues/new?title=chess%7C1%7C0%7Cg1f3&body=Just%20press%20Create.%20Don%27t%20change%20the%20title.%20The%20board%20updates%20in%20about%20a%20minute.) · [h3](https://github.com/usama-codes/usama-codes/issues/new?title=chess%7C1%7C0%7Cg1h3&body=Just%20press%20Create.%20Don%27t%20change%20the%20title.%20The%20board%20updates%20in%20about%20a%20minute.) |
-| Pawn a2 | [a3](https://github.com/usama-codes/usama-codes/issues/new?title=chess%7C1%7C0%7Ca2a3&body=Just%20press%20Create.%20Don%27t%20change%20the%20title.%20The%20board%20updates%20in%20about%20a%20minute.) · [a4](https://github.com/usama-codes/usama-codes/issues/new?title=chess%7C1%7C0%7Ca2a4&body=Just%20press%20Create.%20Don%27t%20change%20the%20title.%20The%20board%20updates%20in%20about%20a%20minute.) |
-| Pawn b2 | [b3](https://github.com/usama-codes/usama-codes/issues/new?title=chess%7C1%7C0%7Cb2b3&body=Just%20press%20Create.%20Don%27t%20change%20the%20title.%20The%20board%20updates%20in%20about%20a%20minute.) · [b4](https://github.com/usama-codes/usama-codes/issues/new?title=chess%7C1%7C0%7Cb2b4&body=Just%20press%20Create.%20Don%27t%20change%20the%20title.%20The%20board%20updates%20in%20about%20a%20minute.) |
-| Pawn c2 | [c3](https://github.com/usama-codes/usama-codes/issues/new?title=chess%7C1%7C0%7Cc2c3&body=Just%20press%20Create.%20Don%27t%20change%20the%20title.%20The%20board%20updates%20in%20about%20a%20minute.) · [c4](https://github.com/usama-codes/usama-codes/issues/new?title=chess%7C1%7C0%7Cc2c4&body=Just%20press%20Create.%20Don%27t%20change%20the%20title.%20The%20board%20updates%20in%20about%20a%20minute.) |
-| Pawn d2 | [d3](https://github.com/usama-codes/usama-codes/issues/new?title=chess%7C1%7C0%7Cd2d3&body=Just%20press%20Create.%20Don%27t%20change%20the%20title.%20The%20board%20updates%20in%20about%20a%20minute.) · [d4](https://github.com/usama-codes/usama-codes/issues/new?title=chess%7C1%7C0%7Cd2d4&body=Just%20press%20Create.%20Don%27t%20change%20the%20title.%20The%20board%20updates%20in%20about%20a%20minute.) |
-| Pawn e2 | [e3](https://github.com/usama-codes/usama-codes/issues/new?title=chess%7C1%7C0%7Ce2e3&body=Just%20press%20Create.%20Don%27t%20change%20the%20title.%20The%20board%20updates%20in%20about%20a%20minute.) · [e4](https://github.com/usama-codes/usama-codes/issues/new?title=chess%7C1%7C0%7Ce2e4&body=Just%20press%20Create.%20Don%27t%20change%20the%20title.%20The%20board%20updates%20in%20about%20a%20minute.) |
-| Pawn f2 | [f3](https://github.com/usama-codes/usama-codes/issues/new?title=chess%7C1%7C0%7Cf2f3&body=Just%20press%20Create.%20Don%27t%20change%20the%20title.%20The%20board%20updates%20in%20about%20a%20minute.) · [f4](https://github.com/usama-codes/usama-codes/issues/new?title=chess%7C1%7C0%7Cf2f4&body=Just%20press%20Create.%20Don%27t%20change%20the%20title.%20The%20board%20updates%20in%20about%20a%20minute.) |
-| Pawn g2 | [g3](https://github.com/usama-codes/usama-codes/issues/new?title=chess%7C1%7C0%7Cg2g3&body=Just%20press%20Create.%20Don%27t%20change%20the%20title.%20The%20board%20updates%20in%20about%20a%20minute.) · [g4](https://github.com/usama-codes/usama-codes/issues/new?title=chess%7C1%7C0%7Cg2g4&body=Just%20press%20Create.%20Don%27t%20change%20the%20title.%20The%20board%20updates%20in%20about%20a%20minute.) |
-| Pawn h2 | [h3](https://github.com/usama-codes/usama-codes/issues/new?title=chess%7C1%7C0%7Ch2h3&body=Just%20press%20Create.%20Don%27t%20change%20the%20title.%20The%20board%20updates%20in%20about%20a%20minute.) · [h4](https://github.com/usama-codes/usama-codes/issues/new?title=chess%7C1%7C0%7Ch2h4&body=Just%20press%20Create.%20Don%27t%20change%20the%20title.%20The%20board%20updates%20in%20about%20a%20minute.) |
+| Pawn a7 | [a5](https://github.com/usama-codes/usama-codes/issues/new?title=chess%7C1%7C1%7Ca7a5&body=Just%20press%20Create.%20Don%27t%20change%20the%20title.%20The%20board%20updates%20in%20about%20a%20minute.) · [a6](https://github.com/usama-codes/usama-codes/issues/new?title=chess%7C1%7C1%7Ca7a6&body=Just%20press%20Create.%20Don%27t%20change%20the%20title.%20The%20board%20updates%20in%20about%20a%20minute.) |
+| Pawn b7 | [b5](https://github.com/usama-codes/usama-codes/issues/new?title=chess%7C1%7C1%7Cb7b5&body=Just%20press%20Create.%20Don%27t%20change%20the%20title.%20The%20board%20updates%20in%20about%20a%20minute.) · [b6](https://github.com/usama-codes/usama-codes/issues/new?title=chess%7C1%7C1%7Cb7b6&body=Just%20press%20Create.%20Don%27t%20change%20the%20title.%20The%20board%20updates%20in%20about%20a%20minute.) |
+| Pawn c7 | [c5](https://github.com/usama-codes/usama-codes/issues/new?title=chess%7C1%7C1%7Cc7c5&body=Just%20press%20Create.%20Don%27t%20change%20the%20title.%20The%20board%20updates%20in%20about%20a%20minute.) · [c6](https://github.com/usama-codes/usama-codes/issues/new?title=chess%7C1%7C1%7Cc7c6&body=Just%20press%20Create.%20Don%27t%20change%20the%20title.%20The%20board%20updates%20in%20about%20a%20minute.) |
+| Pawn d7 | [d5](https://github.com/usama-codes/usama-codes/issues/new?title=chess%7C1%7C1%7Cd7d5&body=Just%20press%20Create.%20Don%27t%20change%20the%20title.%20The%20board%20updates%20in%20about%20a%20minute.) · [d6](https://github.com/usama-codes/usama-codes/issues/new?title=chess%7C1%7C1%7Cd7d6&body=Just%20press%20Create.%20Don%27t%20change%20the%20title.%20The%20board%20updates%20in%20about%20a%20minute.) |
+| Pawn e7 | [e5](https://github.com/usama-codes/usama-codes/issues/new?title=chess%7C1%7C1%7Ce7e5&body=Just%20press%20Create.%20Don%27t%20change%20the%20title.%20The%20board%20updates%20in%20about%20a%20minute.) · [e6](https://github.com/usama-codes/usama-codes/issues/new?title=chess%7C1%7C1%7Ce7e6&body=Just%20press%20Create.%20Don%27t%20change%20the%20title.%20The%20board%20updates%20in%20about%20a%20minute.) |
+| Pawn f7 | [f5](https://github.com/usama-codes/usama-codes/issues/new?title=chess%7C1%7C1%7Cf7f5&body=Just%20press%20Create.%20Don%27t%20change%20the%20title.%20The%20board%20updates%20in%20about%20a%20minute.) · [f6](https://github.com/usama-codes/usama-codes/issues/new?title=chess%7C1%7C1%7Cf7f6&body=Just%20press%20Create.%20Don%27t%20change%20the%20title.%20The%20board%20updates%20in%20about%20a%20minute.) |
+| Pawn g7 | [g5](https://github.com/usama-codes/usama-codes/issues/new?title=chess%7C1%7C1%7Cg7g5&body=Just%20press%20Create.%20Don%27t%20change%20the%20title.%20The%20board%20updates%20in%20about%20a%20minute.) · [g6](https://github.com/usama-codes/usama-codes/issues/new?title=chess%7C1%7C1%7Cg7g6&body=Just%20press%20Create.%20Don%27t%20change%20the%20title.%20The%20board%20updates%20in%20about%20a%20minute.) |
+| Pawn h7 | [h5](https://github.com/usama-codes/usama-codes/issues/new?title=chess%7C1%7C1%7Ch7h5&body=Just%20press%20Create.%20Don%27t%20change%20the%20title.%20The%20board%20updates%20in%20about%20a%20minute.) · [h6](https://github.com/usama-codes/usama-codes/issues/new?title=chess%7C1%7C1%7Ch7h6&body=Just%20press%20Create.%20Don%27t%20change%20the%20title.%20The%20board%20updates%20in%20about%20a%20minute.) |
+| Knight b8 | [a6](https://github.com/usama-codes/usama-codes/issues/new?title=chess%7C1%7C1%7Cb8a6&body=Just%20press%20Create.%20Don%27t%20change%20the%20title.%20The%20board%20updates%20in%20about%20a%20minute.) · [c6](https://github.com/usama-codes/usama-codes/issues/new?title=chess%7C1%7C1%7Cb8c6&body=Just%20press%20Create.%20Don%27t%20change%20the%20title.%20The%20board%20updates%20in%20about%20a%20minute.) |
+| Knight g8 | [f6](https://github.com/usama-codes/usama-codes/issues/new?title=chess%7C1%7C1%7Cg8f6&body=Just%20press%20Create.%20Don%27t%20change%20the%20title.%20The%20board%20updates%20in%20about%20a%20minute.) · [h6](https://github.com/usama-codes/usama-codes/issues/new?title=chess%7C1%7C1%7Cg8h6&body=Just%20press%20Create.%20Don%27t%20change%20the%20title.%20The%20board%20updates%20in%20about%20a%20minute.) |
 
 </details>
+
+<details>
+<summary><b>Recent moves</b></summary>
+<br>
+
+| # | Move | Player |
+| :-- | :-- | :-- |
+| 1. | e4 | [usama-codes](https://github.com/usama-codes) |
+
+</details>
+
+**Top players:** [usama-codes](https://github.com/usama-codes) (1)
 
 <!-- chess:end -->

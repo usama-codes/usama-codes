@@ -1,6 +1,14 @@
 {
  "game": 1,
- "moves": [],
+ "moves": [
+  {
+   "uci": "e2e4",
+   "san": "e4",
+   "user": "usama-codes"
+  }
+ ],
  "last_result": null,
- "players": {}
+ "players": {
+  "usama-codes": 1
+ }
 }
