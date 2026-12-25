@@ -158,7 +158,7 @@ def section(state, image):
     groups = {}
     for move in board.legal_moves:
         groups.setdefault(move.from_square, []).append(move)
-    out += ["<details>", "<summary><b>👉 Make your move</b></summary>", "<br>", "", "| Piece | Move to |", "| :-- | :-- |"]
+    out += ["<details open>", "<summary><b>👉 Make your move</b></summary>", "<br>", "", "| Piece | Move to |", "| :-- | :-- |"]
     for square in sorted(groups):
         piece = NAMES[board.piece_type_at(square)]
         targets = []

@@ -141,7 +141,7 @@ I'm a Software Engineering student in Islamabad, Pakistan, building across three
 
 <p align="center"><img src="chess/board-1-0.svg" width="420" alt="Chess board, White to move"></p>
 
-<details>
+<details open>
 <summary><b>👉 Make your move</b></summary>
 <br>
 
