@@ -1,0 +1,47 @@
+name: Community chess
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  move:
+    if: startsWith(github.event.issue.title, 'chess|')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install chess==1.11.2
+      - name: Play the move
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_USER: ${{ github.event.issue.user.login }}
+          RESULT_FILE: ${{ runner.temp }}/result.md
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # If another move lands first, start again from the new board.
+          for attempt in 1 2 3 4 5; do
+            git fetch -q origin "${{ github.event.repository.default_branch }}"
+            git reset -q --hard FETCH_HEAD
+            python chess/game.py
+            git add -A README.md chess
+            git diff --cached --quiet && exit 0
+            git commit -qm "Chess move from issue #${{ github.event.issue.number }}"
+            git push -q origin "HEAD:${{ github.event.repository.default_branch }}" && exit 0
+            sleep $((attempt * 2))
+          done
+          exit 1
+      - name: Reply and close
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue comment ${{ github.event.issue.number }} -R "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/result.md"
+          gh issue close ${{ github.event.issue.number }} -R "$GITHUB_REPOSITORY"
