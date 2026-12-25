@@ -70,7 +70,7 @@ def section(state, image):
     board = board_of(state)
     side = "White ⚪" if board.turn else "Black ⚫"
     check = " You're in **check**!" if board.is_check() else ""
-    out = [START, "## ♟️ Community chess", "",
+    out = [START, "## 🎁 Did you scroll to the end? Here's your treat", "", "### ♟️ Community chess", "",
            f"**Game {state['game']} · {side} to move.**{check} Anyone can play: pick a move, press **Create** on the page that opens, "
            "and the board updates in about a minute. One move per turn, so you can't play twice in a row.", "",
            f'<p align="center"><img src="{image}" width="420" alt="Chess board, {side.split()[0]} to move"></p>', ""]
