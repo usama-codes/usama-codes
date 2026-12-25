@@ -1,130 +1,119 @@
-<h1 align="center">Osama Ayaz</h1>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <img src="assets/banner-light.svg" width="100%" alt="Osama Ayaz. Software Engineering student at SEECS, NUST. Flutter, full-stack web and applied AI.">
+  </picture>
+</p>
 
 <p align="center">
-  Software Engineering student at SEECS, NUST · Flutter · Full-Stack Web · Applied AI
+  <a href="https://www.osamaayaz.dev"><img src="https://img.shields.io/badge/Portfolio-www.osamaayaz.dev-111827?logo=vercel&logoColor=white&style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://linkedin.com/in/osama-ayaz-2005abc"><img src="https://img.shields.io/badge/LinkedIn-Osama_Ayaz-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:usamaayaz475@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-EA4335?logo=gmail&logoColor=white&style=for-the-badge" alt="Email"></a>
 </p>
 
-<p align="center">
-  <a href="https://www.osamaayaz.dev"><img src="https://img.shields.io/badge/Portfolio-www.osamaayaz.dev-111827?logo=vercel&logoColor=white" alt="Portfolio"></a>
-  <a href="https://linkedin.com/in/osama-ayaz-2005abc"><img src="https://img.shields.io/badge/LinkedIn-Osama_Ayaz-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:usamaayaz475@gmail.com"><img src="https://img.shields.io/badge/Email-usamaayaz475@gmail.com-EA4335?logo=gmail&logoColor=white" alt="Email"></a>
-</p>
+I'm a Software Engineering student in Islamabad, Pakistan, building across three areas: **mobile** (Flutter), **full-stack web** (Next.js / MERN) and **AI**.
 
----
+> **🔭 Building** · **Dynamic Software Interfaces**, my final year project at SEECS: an LLM-driven, permission-aware layer that adapts enterprise UIs from natural-language requests<br>
+> **📱 Working on** · Flutter, while keeping my AI skills sharp through real projects<br>
+> **🧭 Exploring** · agentic AI
 
-## About
+## 🧰 Toolbox
 
-I'm a Software Engineering student in Islamabad, Pakistan, building across three areas: **mobile** (Flutter), **full-stack web** (Next.js / MERN) and **AI**. Right now I'm working on Flutter while keeping my AI skills sharp through real projects.
+<table>
+  <tr>
+    <th width="22%">📱 Mobile</th>
+    <th width="39%">🌐 Web</th>
+    <th width="39%">🧠 AI & systems</th>
+  </tr>
+  <tr valign="top">
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" width="40" height="40" alt="Flutter" title="Flutter" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" width="40" height="40" alt="Dart" title="Dart" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" width="40" height="40" alt="Android" title="Android" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" height="40" alt="Java" title="Java" /></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript" title="JavaScript" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40" height="40" alt="TypeScript" title="TypeScript" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" height="40" alt="React" title="React" /> <img src="https://cdn.simpleicons.org/nextdotjs/888888" width="40" height="40" alt="Next.js" title="Next.js" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="40" height="40" alt="Node.js" title="Node.js" /> <img src="https://cdn.simpleicons.org/express/888888" width="40" height="40" alt="Express" title="Express" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="40" height="40" alt="Tailwind CSS" title="Tailwind CSS" /> <img src="https://cdn.simpleicons.org/flask/888888" width="40" height="40" alt="Flask" title="Flask" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="40" height="40" alt="MongoDB" title="MongoDB" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" height="40" alt="MySQL" title="MySQL" /></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40" alt="Python" title="Python" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="40" height="40" alt="C++" title="C++" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="40" height="40" alt="PyTorch" title="PyTorch" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="40" height="40" alt="TensorFlow" title="TensorFlow" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/keras/keras-original.svg" width="40" height="40" alt="Keras" title="Keras" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="40" height="40" alt="scikit-learn" title="scikit-learn" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" width="40" height="40" alt="OpenCV" title="OpenCV" /> <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/langchain-color.svg" width="40" height="40" alt="LangChain" title="LangChain" /> <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/llamaindex-color.svg" width="40" height="40" alt="LlamaIndex" title="LlamaIndex" /></td>
+  </tr>
+</table>
 
-## Currently
+## 🚀 Featured builds
 
-- Final year project at SEECS: **Dynamic Software Interfaces**, an LLM-driven, permission-aware layer that adapts enterprise UIs from natural-language requests
-- Exploring agentic AI
+<table>
+<tr valign="top">
+<td width="50%">
 
----
+### 💸 [Raqam AI](https://github.com/usama-codes/raqam-ai)
+**Urdu-first finance assistant.** Talk to it in Roman Urdu, Arabic-script Urdu or English.
 
-## Tech Stack
+- Transactions, budgets, recurring bills and goals
+- Trends, projections and anomaly alerts
+- OCR for utility bills, CSV import for bank statements
 
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" width="48" height="48" alt="" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" width="48" height="48" alt="" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" width="48" height="48" alt="" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="48" height="48" alt="" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="48" height="48" alt="" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="48" height="48" alt="" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="48" height="48" alt="" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="48" height="48" alt="" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="48" height="48" alt="" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/nextdotjs/888888" width="48" height="48" alt="" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="48" height="48" alt="" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/express/888888" width="48" height="48" alt="" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="48" height="48" alt="" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" width="48" height="48" alt="" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="48" height="48" alt="" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="48" height="48" alt="" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" width="48" height="48" alt="" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="48" height="48" alt="" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="48" height="48" alt="" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/keras/keras-original.svg" width="48" height="48" alt="" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="48" height="48" alt="" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/langchain-color.svg" width="48" height="48" alt="" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/llamaindex-color.svg" width="48" height="48" alt="" />&nbsp;&nbsp;
-</p>
+`Next.js` `Convex` `Clerk` `OpenAI Agents SDK` `Gemini`
 
----
+**[▶ Live demo](https://raqam-ai.vercel.app/)**
 
-## My Projects
+</td>
+<td width="50%">
 
-### [Raqam AI](https://github.com/usama-codes/raqam-ai) · [Live](https://raqam-ai.vercel.app/)
-Urdu-first finance assistant for transactions, budgets, recurring bills and goals, with a dashboard for trend analysis, projections and anomaly alerts. Talk to it by voice, in Roman Urdu, Arabic-script Urdu or English. Includes OCR for utility bills and CSV import for bank statements.
+### 🔬 [Second Look](https://github.com/usama-codes/ISIC-2024-Competition)
+**Skin lesion classifier** (malignant vs. benign) on ISIC 2024, with **AUC 0.87**.
 
-`TypeScript` `Next.js` `Convex` `Clerk` `OpenAI Agents SDK` `Gemini`
+- Transfer learning plus color, LBP texture and contour features
+- Recall-prioritised threshold for screening
+- TFLite, fully client-side: nothing gets uploaded
 
-### [Second Look](https://github.com/usama-codes/ISIC-2024-Competition) · [Live](https://isic-2024.vercel.app/)
-Skin lesion classifier (malignant vs. benign) built on the ISIC 2024 dataset.
-- Transfer learning with custom color histograms, LBP texture and contour-based shape features
-- Targeted augmentation for class imbalance; **AUC 0.87**
-- Recall-prioritised threshold for a screening context
-- Quantized to TFLite for fully client-side, zero-upload inference
-- Next.js interface with drag-and-drop upload, confidence scores, Firebase scan history and WCAG-accessible design
+`Python` `TensorFlow/Keras` `EfficientNetB0` `TF.js` `Next.js`
 
-`Python` `TensorFlow/Keras` `EfficientNetB0` `TFLite` `TF.js` `Next.js`
+**[▶ Live demo](https://isic-2024.vercel.app/)**
 
-### [MediAssist](https://github.com/usama-codes/medical-ai-voice-agent)
-AI telemedicine platform with real-time voice consultations using specialized medical agents, symptom analysis, live transcription and automatically generated structured medical reports.
+</td>
+</tr>
+<tr valign="top">
+<td>
 
-`Next.js` `React` `TypeScript` `Tailwind CSS` `LangGraph` `LlamaIndex` `Voice AI`
+### 🩺 [MediAssist](https://github.com/usama-codes/medical-ai-voice-agent)
+**AI telemedicine platform** with real-time voice consultations.
 
-### [Inquire: Search Engine](https://github.com/usama-codes/search-engine)
-Search engine over **1.39M+ Medium articles**: an offline Python indexing pipeline feeding a low-latency C++ query engine.
-- 521k-word lexicon, forward and inverted indexes split into 50 barrels for parallel queries
-- NLTK tokenization and lemmatization, TF-IDF ranking
-- Flask ingestion API, C++ ranking engine, React/TypeScript frontend
+- Specialized medical agents and symptom analysis
+- Live transcription
+- Auto-generated structured medical reports
 
-`C++` `Python` `Flask` `React` `TypeScript` `NLTK`
+`Next.js` `TypeScript` `LangGraph` `LlamaIndex` `Voice AI`
+
+</td>
+<td>
+
+### 🔎 [Inquire](https://github.com/usama-codes/search-engine)
+**Search engine over 1.39M+ Medium articles.**
+
+- Python indexing pipeline, low-latency C++ query engine
+- 521k-word lexicon, indexes split into 50 barrels
+- TF-IDF ranking, Flask ingestion API, React frontend
+
+`C++` `Python` `Flask` `React` `NLTK`
+
+</td>
+</tr>
+</table>
 
 <details>
-<summary><b>More</b></summary>
-
+<summary><b>More builds</b></summary>
 <br>
 
-**[Lost & Found Hub](https://github.com/usama-codes/lost-and-found-app)**: 
-
-A full-stack platform for university communities with auth-only registration, multi-image item reporting, ownership verification and a gamified contributor leaderboard.
-
-`Next.js` `TypeScript` `React` `MongoDB` `NextAuth`
-
-**[Festiva](https://github.com/OmgItsAmmer/FESTIVA-Event-Managment-App)**: 
-
-Android app for sports ground reservations, waiting queues and society event tracking across the university.
-
-`Java` `Android SDK`
+- **[Lost & Found Hub](https://github.com/usama-codes/lost-and-found-app)**: a platform for university communities with auth-only registration, multi-image item reporting, ownership verification and a gamified contributor leaderboard. `Next.js` `TypeScript` `MongoDB` `NextAuth`
+- **[Festiva](https://github.com/OmgItsAmmer/FESTIVA-Event-Managment-App)**: Android app for sports ground reservations, waiting queues and society event tracking across the university. `Java` `Android SDK`
 
 </details>
 
----
+## 🗺️ Journey
 
-## Experience
+| When | What |
+| :-- | :-- |
+| **Apr – Jul 2026** | 📱 **Flutter Developer**, Cognitive Health Intl.<br>Built Flutter applications as part of a highly skilled team |
+| **Feb – May 2024** | 🔬 **ML/DL Intern**, Murabbi<br>Independent cancer detection project: ResNet50 transfer learning, custom features and CNN classification on ISIC imaging data |
+| **2023 – Present** | 🎓 **B.E. Software Engineering**, SEECS, NUST |
+| **2021 – 2023** | 📚 **FSc Pre-Engineering**, Army Public School and College, Mardan |
 
-**Flutter Developer** @ *Cognitive Health Intl.* 
-
-· *April 2026 – July 2026*
-
-Building Flutter applications as part of a highly skilled team.
-
-**ML/DL Intern** @ *Murabbi* 
-
-*Feb 2024 – May 2024*
-
-Worked independently on a cancer detection project: transfer learning on ResNet50, custom feature engineering and CNN-based classification on real-world ISIC medical imaging data.
-
-## Education
-
-**B.E. Software Engineering**, SEECS, NUST · *2023 – Present*
-
-**FSc Pre-Engineering**, Army Public School and College, Mardan · *2021 – 2023*
-
-## Certifications
+<details>
+<summary><b>📜 Certifications</b></summary>
+<br>
 
 [![ML Specialization](https://img.shields.io/badge/Coursera-Machine_Learning_Specialization-0056D2?logo=coursera&logoColor=white)](https://coursera.org/share/840c00b7103ab0b2f9826ee29456c71f)
 [![NLP Probabilistic Models](https://img.shields.io/badge/Coursera-NLP_with_Probabilistic_Models-0056D2?logo=coursera&logoColor=white)](https://coursera.org/share/db61dcfcb5b66473fd64a7478d36b837)
@@ -132,13 +121,13 @@ Worked independently on a cancer detection project: transfer learning on ResNet5
 [![HackerRank Python](https://img.shields.io/badge/HackerRank-Python_Basic-2EC866?logo=hackerrank&logoColor=white)](https://www.hackerrank.com/certificates/94391b047436)
 [![HackerRank Problem Solving](https://img.shields.io/badge/HackerRank-Problem_Solving_Basic-2EC866?logo=hackerrank&logoColor=white)](https://www.hackerrank.com/certificates/3ed999c56589)
 
----
+</details>
 
-## GitHub Stats
+## 🔥 Streak
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=usama-codes&hide_border=true&theme=tokyonight">
-    <img alt="" src="https://streak-stats.demolab.com/?user=usama-codes&hide_border=true">
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=usama-codes&hide_border=true&background=0D1117&ring=2DD4BF&fire=FBBF24&currStreakLabel=2DD4BF&currStreakNum=F0F6FC&sideNums=F0F6FC&sideLabels=8B949E&dates=8B949E&stroke=30363D">
+    <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=usama-codes&hide_border=true&ring=0D9488&fire=D97706&currStreakLabel=0D9488">
   </picture>
 </p>
