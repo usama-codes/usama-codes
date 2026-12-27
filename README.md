@@ -13,17 +13,17 @@
 
 I'm a Software Engineering student in Islamabad, Pakistan, building across three areas: **mobile** (Flutter), **full-stack web** (Next.js / MERN) and **AI**.
 
-> **🔭 Building** · **Dynamic Software Interfaces**, my final year project at SEECS: an LLM-driven, permission-aware layer that adapts enterprise UIs from natural-language requests<br>
-> **📱 Working on** · Flutter, while keeping my AI skills sharp through real projects<br>
-> **🧭 Exploring** · agentic AI
+> **Building** · **Dynamic Software Interfaces**, my final year project at SEECS: an LLM-driven, permission-aware layer that adapts enterprise UIs from natural-language requests<br>
+> **Working on** · Flutter, while keeping my AI skills sharp through real projects<br>
+> **Exploring** · agentic AI
 
-## 🧰 Toolbox
+## Toolbox
 
 <table>
   <tr>
-    <th width="22%">📱 Mobile</th>
-    <th width="39%">🌐 Web</th>
-    <th width="39%">🧠 AI & systems</th>
+    <th width="22%">Mobile</th>
+    <th width="39%">Web</th>
+    <th width="39%">AI & systems</th>
   </tr>
   <tr valign="top">
     <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" width="40" height="40" alt="Flutter" title="Flutter" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" width="40" height="40" alt="Dart" title="Dart" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" width="40" height="40" alt="Android" title="Android" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" height="40" alt="Java" title="Java" /></td>
@@ -32,13 +32,13 @@ I'm a Software Engineering student in Islamabad, Pakistan, building across three
   </tr>
 </table>
 
-## 🚀 Featured builds
+## Featured builds
 
 <table>
 <tr valign="top">
 <td width="50%">
 
-### 💸 [Raqam AI](https://github.com/usama-codes/raqam-ai)
+### [Raqam AI](https://github.com/usama-codes/raqam-ai)
 **Urdu-first finance assistant.** Talk to it in Roman Urdu, Arabic-script Urdu or English.
 
 - Transactions, budgets, recurring bills and goals
@@ -52,7 +52,7 @@ I'm a Software Engineering student in Islamabad, Pakistan, building across three
 </td>
 <td width="50%">
 
-### 🔬 [Second Look](https://github.com/usama-codes/ISIC-2024-Competition)
+### [Second Look](https://github.com/usama-codes/ISIC-2024-Competition)
 **Skin lesion classifier** (malignant vs. benign) on ISIC 2024, with **AUC 0.87**.
 
 - Transfer learning plus color, LBP texture and contour features
@@ -68,7 +68,7 @@ I'm a Software Engineering student in Islamabad, Pakistan, building across three
 <tr valign="top">
 <td>
 
-### 🩺 [MediAssist](https://github.com/usama-codes/medical-ai-voice-agent)
+### [MediAssist](https://github.com/usama-codes/medical-ai-voice-agent)
 **AI telemedicine platform** with real-time voice consultations.
 
 - Specialized medical agents and symptom analysis
@@ -80,7 +80,7 @@ I'm a Software Engineering student in Islamabad, Pakistan, building across three
 </td>
 <td>
 
-### 🔎 [Inquire](https://github.com/usama-codes/search-engine)
+### [Inquire](https://github.com/usama-codes/search-engine)
 **Search engine over 1.39M+ Medium articles.**
 
 - Python indexing pipeline, low-latency C++ query engine
@@ -102,14 +102,14 @@ I'm a Software Engineering student in Islamabad, Pakistan, building across three
 
 </details>
 
-## 🗺️ Journey
+## Journey
 
 | When | What |
 | :-- | :-- |
-| **Apr – Jul 2026** | 📱 **Flutter Developer**, Cognitive Health Intl.<br>Built Flutter applications as part of a highly skilled team |
-| **Feb – May 2024** | 🔬 **ML/DL Intern**, Murabbi<br>Independent cancer detection project: ResNet50 transfer learning, custom features and CNN classification on ISIC imaging data |
-| **2023 – Present** | 🎓 **B.E. Software Engineering**, SEECS, NUST |
-| **2021 – 2023** | 📚 **FSc Pre-Engineering**, Army Public School and College, Mardan |
+| **Apr – Jul 2026** | **Flutter Developer**, Cognitive Health Intl.<br>Built Flutter applications as part of a highly skilled team |
+| **Feb – May 2024** | **ML/DL Intern**, Murabbi<br>Independent cancer detection project: ResNet50 transfer learning, custom features and CNN classification on ISIC imaging data |
+| **2023 – Present** | **B.E. Software Engineering**, SEECS, NUST |
+| **2021 – 2023** | **FSc Pre-Engineering**, Army Public School and College, Mardan |
 
 <details>
 <summary><b>📜 Certifications</b></summary>
@@ -123,7 +123,7 @@ I'm a Software Engineering student in Islamabad, Pakistan, building across three
 
 </details>
 
-## 🔥 Streak
+## GitHub Stats
 
 <p align="center">
   <picture>
@@ -133,9 +133,9 @@ I'm a Software Engineering student in Islamabad, Pakistan, building across three
 </p>
 
 <!-- chess:start -->
-## 🎁 Did you scroll to the end? Here's your treat
+## Did you scroll to the end? Here's your treat
 
-### ♟️ Community chess
+### Community chess
 
 **Game 1 · Black ⚫ to move.** Anyone can play: pick a move, press **Create** on the page that opens, and the board updates in about a minute. One move per turn, so you can't play twice in a row.
 
